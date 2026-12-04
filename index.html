@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мат. анализ — тесты</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app"></div>
+
+<!-- Порядок подключения важен: сверху вниз -->
+<script src="data/users.js"></script>   <!-- преподаватели, группы и студенты -->
+<script src="js/config.js"></script>    <!-- настройки ИИ (ключ API) -->
+<script src="js/storage.js"></script>   <!-- хранение данных (позже заменим на БД) -->
+<script src="js/utils.js"></script>     <!-- общие функции -->
+<script src="js/ai.js"></script>        <!-- запросы к ИИ -->
+<script src="js/auth.js"></script>      <!-- экран входа -->
+<script src="js/teacher.js"></script>   <!-- кабинет преподавателя -->
+<script src="js/materials.js"></script> <!-- методические материалы -->
+<script src="js/student.js"></script>   <!-- кабинет студента -->
+<script src="js/app.js"></script>       <!-- запуск, переходы между экранами -->
+</body>
+</html>
